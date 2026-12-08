@@ -29,7 +29,7 @@ This guide explains how to reproduce the data cleaning, model training, evaluati
    | `results/tables/` | 17 numbered result tables (CSV) | Both |
    | `results/figures/` | 8 figures written by the notebook (PNG) | Both |
    | `results/predictions/` | 15 per-minute prediction files, one per evaluation month and horizon | Both |
-   | `intraday_project.pdf`, `Intraday_Volatility_Project_Brief.pdf` | The course assignment and the English edition of the brief | Course submission only |
+   | `intraday_project.pdf` | The course assignment | Course submission only |
 
 3. **Fixed run settings.** The random seed is `SEED = 4500` and XGBoost uses `THREADS = 4`. Keep both unchanged to reproduce the saved results exactly; a different thread count can change XGBoost results in the last digits.
 
